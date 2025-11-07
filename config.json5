@@ -1,0 +1,18 @@
+{
+  // Pals birthday bot config
+  // config adheres to https://json5.org/ so comments/trailing commas are allowed
+  "guild_id": 694653665071595573, // test server
+  "birthday_role":1435030537822539966, // test server
+  "birthdays": [
+    // id: discord id, m: month, d:day, tz:timezone
+    // id is a discord snowflake, decimal encoded
+    // month and day are their numerical value, 1-indexed (i.e. january is 1, not zero)
+    // do not include leading zeros in numbers per json spec
+    // timezone IDs adhere to IANA tzdb standard https://en.wikipedia.org/wiki/List_of_tz_database_time_zones so that code can automatically handle daylight savings
+
+    // Jake
+    {"id":115115365935087623, "m":10, "d":28, "tz":"America/New_York"},
+
+    // other users removed for privacy. message me if you want to be added/removed from the config running in prod
+  ]
+}
